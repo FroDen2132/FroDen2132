@@ -9,7 +9,7 @@ Most of my security work lives in private repositories; happy to walk through it
 ## Selected work
 
 **[SOC Mastermind](https://system3.tech)** · Co-Founder, Blue Team & SOAR at System3 Security<br>
-Air-gapped, on-premise AI alert triage layer integrated with FortiSOAR, with deterministic guardrails, a tamper-evident audit trail and reversible actions.<br>
+Air-gapped, on-premise AI alert triage layer integrated with FortiSOAR, with deterministic guardrails and an audit trail.<br>
 ↳ Auto-closed 61% and 85% of benign alerts on CATS and SecAlertBench with zero true attacks closed · tested on a 1,572-alert live FortiSOAR run · accepted into TÜBİTAK BİGG · 3rd at ENVC Boğaziçi Demo Day · patent application filed
 
 **[Ebren](https://github.com/FroDen2132/ebren-showcase)** · AI-powered reverse engineering platform (private; architecture showcase linked)<br>
